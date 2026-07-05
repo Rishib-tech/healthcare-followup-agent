@@ -1,0 +1,10 @@
+autogen
+dotenv
+autogen-agentchat
+autogen-core
+autogen-ext
+dotenv
+openai
+pandas
+asyncio
+ipykernel
