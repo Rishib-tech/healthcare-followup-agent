@@ -1,4 +1,4 @@
-# 🏥 MediCare Patient Follow-Up Agent
+# 🏥 Health Care Patient Follow-Up Agent
 
 An Agentic AI solution for proactive patient follow-up in a healthcare setting using multiple LLM-powered specialist agents.
 
@@ -85,7 +85,7 @@ Clone the repository
 
 ```bash
 git clone <repository_url>
-cd Medicare_followUP_Agents
+cd HealthCare-followUP-Agents
 ```
 
 Create a virtual environment
